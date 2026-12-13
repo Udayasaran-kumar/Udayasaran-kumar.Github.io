@@ -217,7 +217,7 @@ export default function App() {
                 <Icon d={ICONS.mail} /> {links.emailPlain}
               </a>
               <a href={links.whatsapp} target="_blank" rel="noreferrer">
-                <Icon d={ICONS.whatsapp} /> WhatsApp {links.phoneLabel}
+                <Icon d={ICONS.whatsapp} /> WhatsApp
               </a>
               <a href={links.linkedin} target="_blank" rel="noreferrer">
                 <Icon d={ICONS.linkedin} /> LinkedIn

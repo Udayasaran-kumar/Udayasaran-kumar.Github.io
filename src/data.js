@@ -11,8 +11,6 @@ export const links = {
   email: mail("Hello from your portfolio"),
   emailPlain: EMAIL,
   whatsapp: whatsapp(),
-  phone: "tel:+918870407698",
-  phoneLabel: "+91 88704 07698",
   github: GH,
   linkedin: "https://www.linkedin.com/in/udayasaran-kumar-s-93822b244/",
   resume: "./Udayasaran-Kumar-Resume.pdf",
