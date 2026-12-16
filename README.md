@@ -11,7 +11,7 @@ npm run dev
 
 ## Deployment
 
-GitHub Pages. Workflows live in `.github/workflows`.
+GitHub Pages serves the `docs/` folder on `main`. To publish a change, run `npm run build` (it writes to `docs/`), then commit and push `docs/` with the source.
 
 ## Notes
 
