@@ -4,7 +4,7 @@ import OrbitMap from "./OrbitMap.jsx";
 import { education, experience, links, mail, projects, rings, skills } from "./data.js";
 
 const publicBuilds = projects.filter((p) => p.ring !== "work").length;
-const liveApps = projects.filter((p) => p.links.some((l) => l.label === "Live")).length;
+const liveApps = projects.filter((p) => p.links.some((l) => l.label === "Live" || l.label === "Play")).length;
 
 function Icon({ d }) {
   return (
@@ -70,7 +70,7 @@ export default function App() {
             <a className="btn btn-ghost" href="#orbit">
               Explore my work
             </a>
-            <a className="btn btn-ghost" href={links.email}>
+            <a className="btn btn-ghost" href={links.email} target="_blank" rel="noreferrer">
               Email me
             </a>
           </div>
@@ -176,7 +176,7 @@ export default function App() {
                             </a>
                           ))
                         ) : (
-                          <a href={mail(`About ${p.name}`, `Hi Udayasaran, I'd like a walkthrough of ${p.name}.`)}>
+                          <a href={mail(`About ${p.name}`, `Hi Udayasaran, I'd like a walkthrough of ${p.name}.`)} target="_blank" rel="noreferrer">
                             Ask for a walkthrough
                           </a>
                         )}
@@ -232,7 +232,7 @@ export default function App() {
             <h2 id="contact-title">Hiring for a remote role? Let's talk.</h2>
             <p className="section-sub">Based in Madurai, India. Notice period: up to 60 days.</p>
             <div className="contact-links">
-              <a href={links.email}>
+              <a href={links.email} target="_blank" rel="noreferrer">
                 <Icon d={ICONS.mail} /> {links.emailPlain}
               </a>
               <a href={links.whatsapp} target="_blank" rel="noreferrer">

@@ -13,9 +13,9 @@
   <circle cx="190" cy="110" r="150" fill="#ff6b4a" fill-opacity="0.22"/>
   <circle cx="1040" cy="560" r="180" fill="#0d7c7a" fill-opacity="0.18"/>
   <rect x="80" y="78" width="1040" height="474" rx="34" fill="#fffaf2" stroke="#e5d9c7"/>
-  <text x="140" y="190" fill="#5d5b56" font-family="Manrope, Arial, sans-serif" font-size="28" letter-spacing="3">REACT NATIVE DEVELOPER</text>
+  <text x="140" y="190" fill="#5d5b56" font-family="Manrope, Arial, sans-serif" font-size="28" letter-spacing="3">FULL-STACK &amp; AI ENGINEER</text>
   <text x="140" y="278" fill="#1f1e1b" font-family="Syne, Arial, sans-serif" font-size="74" font-weight="700">Udayasaran Kumar S</text>
-  <text x="140" y="340" fill="#5d5b56" font-family="Manrope, Arial, sans-serif" font-size="32">Cross-platform mobile apps, FinTech automation, and AI workflows.</text>
+  <text x="140" y="340" fill="#5d5b56" font-family="Manrope, Arial, sans-serif" font-size="30">Web and mobile products in TypeScript, and AI agents.</text>
   <rect x="140" y="404" width="248" height="58" rx="29" fill="#1f1e1b"/>
   <text x="176" y="441" fill="#fff7ef" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="700">Portfolio</text>
   <rect x="406" y="404" width="322" height="58" rx="29" fill="url(#accent)"/>
