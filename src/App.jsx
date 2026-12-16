@@ -27,7 +27,12 @@ export default function App() {
   return (
     <>
       <Starfield />
-      <div className="nebula" aria-hidden="true" />
+      <div className="aurora" aria-hidden="true">
+        <span className="blob blob-1" />
+        <span className="blob blob-2" />
+        <span className="blob blob-3" />
+      </div>
+      <div className="grid-glow" aria-hidden="true" />
       <a className="skip" href="#main">Skip to content</a>
 
       <header className="site-header">
@@ -45,6 +50,8 @@ export default function App() {
 
       <main id="main">
         <section className="hero" id="top">
+          <div className="hero-grid">
+          <div className="hero-copy">
           <p className="status-pill">
             <span className="pulse" aria-hidden="true" /> Open to remote full-stack, React Native and AI engineering roles
           </p>
@@ -66,6 +73,18 @@ export default function App() {
             <a className="btn btn-ghost" href={links.email}>
               Email me
             </a>
+          </div>
+          </div>
+          <figure className="portrait">
+            <div className="portrait-orbit orbit-a" aria-hidden="true"><span /></div>
+            <div className="portrait-orbit orbit-b" aria-hidden="true"><span /></div>
+            <div className="portrait-frame">
+              <img src="./profile.jpg" alt="Udayasaran Kumar S" width="613" height="407" />
+            </div>
+            <figcaption className="portrait-tag">
+              <span className="pulse" aria-hidden="true" /> Udayasaran Kumar S · Software Engineer
+            </figcaption>
+          </figure>
           </div>
           <dl className="stats">
             <div>
